@@ -1,3 +1,5 @@
 {"ts":"2026-12-15T13:36:26+08:00","cmd":"init","args":{"git_init":true,"skill_installed":true,"source_created":true,"targets_added":6},"status":"ok","ms":106307}
 {"ts":"2026-12-15T13:39:22+08:00","cmd":"push","args":{"message":"Update skills","pull":false},"status":"error","msg":"push failed","ms":32021}
 {"ts":"2026-12-15T13:39:40+08:00","cmd":"pull","status":"error","msg":"local changes must be pushed or stashed before pulling","ms":141}
+{"ts":"2026-12-15T13:39:55+08:00","cmd":"commit","args":{"message":"Update skills"},"status":"ok","ms":501}
+{"ts":"2026-12-15T13:39:57+08:00","cmd":"pull","status":"error","msg":"local changes must be pushed or stashed before pulling","ms":131}
