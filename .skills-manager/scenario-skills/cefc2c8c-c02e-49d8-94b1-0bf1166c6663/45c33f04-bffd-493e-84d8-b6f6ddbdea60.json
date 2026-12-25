@@ -8,8 +8,13 @@
     "claude_code": true,
     "codebuddy": true,
     "codex": true,
+    "cursor": true,
     "deepseek_harness": true,
     "gemini_cli": true,
-    "omp_agent": true
+    "grok": true,
+    "junie": true,
+    "omp_agent": true,
+    "opencode": true,
+    "workbuddy": true
   }
 }

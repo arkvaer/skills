@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49d18060-c6d7-4918-a945-e421b46283a0",
+  "path": "diagnosing-superpowers",
+  "path_key": "diagnosing-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/diagnosing-superpowers",
+    "subpath": "skills/diagnosing-superpowers",
+    "branch": null
+  }
+}

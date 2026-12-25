@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "257effb6-8565-4116-a6bb-7032b19d553a",
+  "path": "writing-skills",
+  "path_key": "writing-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/writing-skills",
+    "subpath": "skills/writing-skills",
+    "branch": null
+  }
+}
